@@ -4,10 +4,10 @@
 # follows.
 
 - name: Orc Night
-  url: https://orcnight.netlify.app/
+  url: https://orcnight.thebengineer.net/
   tags: [SW]
   plot: [0.90, 0.05, 0.05]
-  blurb: Co-op party game where phones, a TV and one VR giant robot hold a town against hundreds of orcs. Coming soon to Steam and itch.io.
+  blurb: Co-op party game where phones, a TV and one VR giant robot hold a town against hundreds of orcs. Out now on itch.io, coming soon to Steam.
   lang: JavaScript
 
 - name: FT8-Hunter
